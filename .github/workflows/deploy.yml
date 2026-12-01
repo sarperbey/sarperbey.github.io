@@ -22,7 +22,7 @@ jobs:
       TINA_TOKEN: ${{ secrets.TINA_TOKEN }}
     steps:
       - uses: actions/checkout@v7
-      - uses: withastro/action@v3
+      - uses: withastro/action@v6
         with:
           node-version: 24
           package-manager: pnpm@11.3.0
@@ -35,4 +35,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
